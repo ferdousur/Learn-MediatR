@@ -82,3 +82,4 @@ C:\Users\mdfer\OneDrive\Documents\dotnet\ServerCampt Batch-3\TodoMediatR\obj\Deb
 C:\Users\mdfer\OneDrive\Documents\dotnet\ServerCampt Batch-3\TodoMediatR\obj\Debug\net10.0\TodoMediatR.pdb
 C:\Users\mdfer\OneDrive\Documents\dotnet\ServerCampt Batch-3\TodoMediatR\obj\Debug\net10.0\TodoMediatR.genruntimeconfig.cache
 C:\Users\mdfer\OneDrive\Documents\dotnet\ServerCampt Batch-3\TodoMediatR\obj\Debug\net10.0\ref\TodoMediatR.dll
+C:\Users\mdfer\OneDrive\Documents\dotnet\ServerCampt Batch-3\TodoMediatR\obj\Debug\net10.0\TodoMediatR.sourcelink.json

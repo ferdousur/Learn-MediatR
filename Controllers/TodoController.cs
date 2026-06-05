@@ -1,5 +1,6 @@
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
+using TodoMediatR.CommonForPagination;
 using TodoMediatR.Features.Todos.Commands;
 using TodoMediatR.Features.Todos.Queries;
 
@@ -25,9 +26,9 @@ public class TodoController : ControllerBase
 
 
     [HttpGet]
-    public async Task<IActionResult> GetAllTodo()
+    public async Task<IActionResult> GetAllTodo([FromQuery]PaginationParams req)
     {
-      var allTodo=await _mediator.Send(new GetAllTodosQuery());
+      var allTodo=await _mediator.Send(new GetAllTodosQuery(req));
 
       return Ok(allTodo); 
     }
