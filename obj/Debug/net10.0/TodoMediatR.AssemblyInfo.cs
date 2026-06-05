@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TodoMediatR")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29d23671cccf148aaad38ccb3011411b90383ebd")]
 [assembly: System.Reflection.AssemblyProductAttribute("TodoMediatR")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TodoMediatR")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

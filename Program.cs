@@ -23,9 +23,9 @@ using var scope = app.Services.CreateScope();
 var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
 
 db.Todos.AddRange(
-    new TodoItem { Title = "বাজার করো" },
-    new TodoItem { Title = "ঘর পরিষ্কার করো" },
-    new TodoItem { Title = "কোড লেখো" }
+    new TodoItem { Title = "Go to School" },
+    new TodoItem { Title = "Clean your room" },
+    new TodoItem { Title = "Pracice your code" }
 );
 await db.SaveChangesAsync();
 

@@ -422,19 +422,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\User\\.nuget\\packages\\": {}
+    "C:\\Users\\mdfer\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\TodoMediatR\\TodoMediatR.csproj",
+      "projectUniqueName": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\TodoMediatR\\TodoMediatR.csproj",
       "projectName": "TodoMediatR",
-      "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\TodoMediatR\\TodoMediatR.csproj",
-      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\TodoMediatR\\obj\\",
+      "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\TodoMediatR\\TodoMediatR.csproj",
+      "packagesPath": "C:\\Users\\mdfer\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\TodoMediatR\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\mdfer\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -496,7 +496,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
