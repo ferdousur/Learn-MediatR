@@ -18,3 +18,15 @@ A simple Todo app built to learn MediatR from scratch in ASP.NET Core.
 - Entity Framework Core (InMemory)
 
 ## Project Structure
+Features/
+└── Todos/
+├── Commands/
+│   ├── CreateTodoCommand.cs
+│   └── DeleteTodoCommand.cs
+└── Queries/
+└── GetAllTodosQuery.cs
+
+
+## How it works
+
+Controller → sends Command/Query via IMediator → MediatR routes to Handler → Handler does the work → returns response
